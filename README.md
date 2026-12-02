@@ -12,8 +12,6 @@ A personal portfolio that brings together my professional journey and developer 
 <br/>
 
 <img width="1805" height="927" alt="image" src="https://github.com/user-attachments/assets/7d379bc0-8868-4894-be8e-dd569c960d89" />
-![Uploading image.png…]()
-
 
 <br/>
 

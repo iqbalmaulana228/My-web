@@ -25,11 +25,11 @@ export default function SlingThemeButton({ isDark, onToggle }) {
       <span className="theme-switcher-hint" aria-hidden="true">{isDark ? 'RETURN TO LIGHT SIDE' : 'ENTER DARK SIDE'}</span>
       <SlingButton
         onSend={onToggle}
-        padColor={isDark ? '#17243c' : '#f5f5f5'}
-        iconColor={isDark ? '#ffc72c' : '#140a9a'}
-        accentColor="#ffc72c"
-        wellColor={isDark ? '#0b1120' : '#e2e8f0'}
-        bandColor={isDark ? '#a6a1ff' : '#140a9a'}
+        padColor={isDark ? '#181a1e' : '#f5f5f5'}
+        iconColor={isDark ? '#d4ff00' : '#140a9a'}
+        accentColor="#d4ff00"
+        wellColor={isDark ? '#0e0f11' : '#e2e8f0'}
+        bandColor={isDark ? '#d4ff00' : '#140a9a'}
         size={56}
         strokeWidth={3}
         armAt={48}

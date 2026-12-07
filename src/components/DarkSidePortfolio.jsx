@@ -9,14 +9,11 @@ import {
   Check,
   ChevronRight,
   Clapperboard,
-  Code2,
   Cpu,
   FileText,
   Folder,
-  Github,
+  GitBranch,
   Hand,
-  Linkedin,
-  Music2,
   Pause,
   Play,
   ScanText,
@@ -309,7 +306,7 @@ export default function DarkSidePortfolio({ active = true }) {
                 VIEW BUILDS <ArrowDownRight size={17} />
               </a>
               <a className="ds-button ds-button--dark" href={GITHUB} target="_blank" rel="noreferrer">
-                <Github size={16} /> GITHUB PROFILE <ArrowUpRight size={14} />
+                <GitBranch size={16} /> GITHUB PROFILE <ArrowUpRight size={14} />
               </a>
             </div>
 
@@ -442,7 +439,7 @@ export default function DarkSidePortfolio({ active = true }) {
                     <button type="button" onClick={() => setSelectedProject(selectedProject?.id === project.id ? null : project)}>
                       {selectedProject?.id === project.id ? 'CLOSE NOTES' : 'PROJECT NOTES'} <ChevronRight size={13} />
                     </button>
-                    <a href={project.url} target="_blank" rel="noreferrer" aria-label={'Open ' + project.name + ' source on GitHub'}><Github size={15} /><ArrowUpRight size={12} /></a>
+                    <a href={project.url} target="_blank" rel="noreferrer" aria-label={'Open ' + project.name + ' source on GitHub'}><GitBranch size={15} /><ArrowUpRight size={12} /></a>
                   </div>
                 </article>
               );
@@ -508,8 +505,8 @@ export default function DarkSidePortfolio({ active = true }) {
               <h3>LET'S MAKE<br /><em>SOMETHING.</em></h3>
               <p>Connect through GitHub or LinkedIn. The next interesting project usually starts with a conversation.</p>
               <div className="ds-contact-links">
-                <a href={GITHUB} target="_blank" rel="noreferrer"><Github size={18} /><span><small>GITHUB</small><strong>@iqbalmaulana228</strong></span><ArrowUpRight size={16} /></a>
-                <a href={LINKEDIN} target="_blank" rel="noreferrer"><Linkedin size={18} /><span><small>LINKEDIN</small><strong>Professional profile</strong></span><ArrowUpRight size={16} /></a>
+                <a href={GITHUB} target="_blank" rel="noreferrer"><GitBranch size={18} /><span><small>GITHUB</small><strong>@iqbalmaulana228</strong></span><ArrowUpRight size={16} /></a>
+                <a href={LINKEDIN} target="_blank" rel="noreferrer"><BriefcaseBusiness size={18} /><span><small>LINKEDIN</small><strong>Professional profile</strong></span><ArrowUpRight size={16} /></a>
               </div>
             </div>
             <div className="ds-terminal-card">

@@ -73,20 +73,33 @@ The alternate view presents my developer profile as a small digital workspace.
 
 The portfolio uses [React Bits](https://reactbits.dev/) components, adapted and styled to fit the visual system.
 
-**Dark Side additions**
+**Dark Side — MAXIMUM LEBAY MODE**
+
+The Dark Side is deliberately over the top. A **Lebay: MAX / chill** switch (nav, dock, or `/lebay` in the terminal) turns the heavy effects on or off; chill mode is the default for visitors who prefer reduced motion.
 
 | Component | Where it is used |
 | --- | --- |
-| `SpotlightCard` | Cursor spotlight around the code editor |
-| `Magnet` | Magnetic movement on the GitHub action |
-| `StarBorder` | Animated border around the primary call to action |
-| `ClickSpark` | Click particles on the repository action |
-| `CountUp` | Animated portfolio summary numbers |
-| `DecryptedText` | Scramble reveal for the status label |
-| `GlareHover` | Light-sweep effect on learning cards |
-| `LogoLoop` | Moving technology stack strip |
-| `ScrollVelocity` | Kinetic build-log typography |
-| `AnimatedContent` | Staggered reveal for learning cards |
+| `FaultyTerminal` | Full-page glitching CRT terminal background |
+| `SplashCursor` | Lime/orange fluid simulation that follows the cursor (desktop) |
+| `TargetCursor` | Spinning corner-bracket cursor that locks onto buttons and cards (desktop) |
+| `Noise` | Film grain, dust, and scratches over the whole page |
+| `ClickSpark` | Star bursts on every click, plus `/party` confetti |
+| `FuzzyText` + `DecryptedText` | Boot screen and the "404: SLEEP NOT FOUND" banner |
+| `GlitchText` | Hero name and section titles |
+| `ShinyText` / `RotatingText` | Name shine and the rotating "I build …" line |
+| `CircularText` | Spinning "LEBAY MODE" badge on the hero card |
+| `Counter` | Rolling-digit stats |
+| `Magnet` | Magnetic buttons and stack chips |
+| `ElectricBorder` | Electric arcs around the 3D agent card |
+| `ScrollVelocity` | Scroll-reactive kinetic bands |
+| `FallingText` | Physics playground for the tech stack (matter-js) |
+| `PixelCard` | Pixel shimmer behind every repository card |
+| `GlareHover` | Auto light sweeps on build-log cards |
+| `ScrambledText` | Paragraph that scrambles under the cursor |
+| `StarBorder` | Orbiting stars around the contact cards |
+| `Dock` | Floating magnifying dock for section navigation (desktop) |
+
+Terminal easter eggs: `/party`, `/lebay`, `/chill`, `/sudo`, `/coffee`.
 
 **Professional Side interactions**
 

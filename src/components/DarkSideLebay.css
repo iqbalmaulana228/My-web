@@ -1,0 +1,314 @@
+/* ==========================================================================
+   Dark Side — "LEBAY MODE" layer.
+   Over-the-top React Bits effects layered on top of the ZZZ street-pop UI.
+   `.ds-lebay-max` = everything on. `.ds-lebay-chill` = effects dialed down.
+   ========================================================================== */
+
+/* ---------- Full-page layers ---------- */
+.ds-terminal-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  opacity: .28;
+  pointer-events: none;
+}
+.ds-terminal-bg .faulty-terminal-container { width: 100%; height: 100%; }
+
+.ds-lebay-max .zzz-nav {
+  box-shadow: 0 2px 0 #000, 0 10px 30px rgba(212, 255, 0, .14);
+}
+
+/* keep muted copy readable on top of the terminal glow */
+.ds-lebay-max main .text-zzz-muted,
+.ds-lebay-max main .zzz-serial {
+  text-shadow: 0 0 6px #0e0f11, 0 0 14px #0e0f11, 0 1px 0 #000;
+}
+.ds-lebay-max main .text-zzz-muted { color: #a3a8b1; }
+
+/* ---------- Lebay switch (nav) ---------- */
+.ds-lebay-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  background: #181a1e;
+  color: #8a8f98;
+  border: 2px solid #000;
+  box-shadow: 3px 3px 0 #000;
+  font: 700 11px/1 var(--font-zzz-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transform: skewX(-10deg);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.ds-lebay-switch > * { transform: skewX(10deg); }
+.ds-lebay-switch:hover { transform: skewX(-10deg) translate(-2px, -2px); box-shadow: 5px 5px 0 #000; }
+.ds-lebay-switch.is-max {
+  background: #ff5500;
+  color: #000;
+  animation: ds-alarm 1.1s steps(2, start) infinite;
+}
+
+/* ---------- Glitch titles ---------- */
+.dark-side-portfolio .ds-glitch {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  white-space: normal;
+  cursor: inherit;
+}
+.ds-enc { color: #ff5500; }
+
+/* ---------- Hero ---------- */
+.ds-hero-card { overflow: visible; }
+.ds-hero-badge {
+  position: absolute;
+  top: -34px;
+  right: -26px;
+  z-index: 5;
+  filter: drop-shadow(4px 4px 0 #000);
+}
+.ds-hero-badge .circular-text {
+  background: radial-gradient(circle, #0e0f11 58%, #181a1e 59%);
+  border: 2px solid #000;
+  font-family: var(--font-zzz-mono);
+}
+.ds-lebay-max .ds-outline-pulse { animation: ds-stroke 2.4s ease-in-out infinite; }
+
+.ds-rotator .text-rotate-highlight {
+  color: #000;
+  font-weight: 700;
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 3px 3px 0 #000;
+  transform: skewX(-8deg);
+}
+.ds-counter {
+  display: block;
+  font-family: var(--font-zzz-display);
+  line-height: 1;
+}
+
+/* ---------- Showcase / stickers / stripes ---------- */
+.ds-showcase { position: relative; min-height: 520px; }
+.ds-showcase > .electric-border { height: 100%; }
+.ds-lebay-max .ds-wobble { animation: ds-wobble 1.6s ease-in-out infinite; }
+.ds-lebay-max .ds-caution-run {
+  background-size: 39.598px 39.598px;
+  animation: ds-stripes-40 .7s linear infinite;
+}
+.ds-lebay-max .ds-bar-run {
+  background-size: 28.284px 28.284px;
+  animation: ds-stripes-28 .5s linear infinite;
+}
+.ds-lebay-max .ds-bass { animation: ds-bass .46s ease-in-out infinite; }
+
+/* ---------- Scroll-velocity bands ---------- */
+.ds-velocity { padding: 6px 0; overflow: hidden; }
+.ds-velocity-lime { background: #d4ff00; color: #000; }
+.ds-velocity-dark { background: #0e0f11; color: #f4f4f6; }
+.ds-parallax { position: relative; overflow: hidden; }
+.ds-scroller {
+  display: flex;
+  white-space: nowrap;
+  font: 400 clamp(34px, 6vw, 84px)/1.08 var(--font-zzz-display);
+  letter-spacing: .01em;
+  text-transform: uppercase;
+}
+.ds-scroller span { flex-shrink: 0; }
+.ds-velocity-dark .ds-parallax:nth-child(odd) .ds-scroller { color: #d4ff00; }
+
+/* ---------- Physics playground ---------- */
+.ds-physics-stage {
+  position: relative;
+  height: 320px;
+  background-image:
+    linear-gradient(rgba(212, 255, 0, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 255, 0, .06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.ds-falling { --falling-text-tile: #0e0f11 !important; --falling-text-tile-ink: #f4f4f6 !important; }
+.ds-falling .falling-text__piece--tile {
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 3px 3px 0 #000;
+  font-family: var(--font-zzz-ui);
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.ds-falling .falling-text__piece--tile[data-highlight] { box-shadow: 3px 3px 0 #000, 0 0 18px rgba(212, 255, 0, .45); }
+
+/* ---------- Pixel project cards ---------- */
+.dark-side-portfolio .ds-pixel-card {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #181a1e;
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 5px 5px 0 #000;
+  user-select: auto;
+}
+.dark-side-portfolio .ds-pixel-card::after { display: none; }
+.dark-side-portfolio .ds-pixel-card:hover { box-shadow: 8px 8px 0 #000, 0 0 36px rgba(212, 255, 0, .16); }
+.ds-pixel-content { position: relative; z-index: 1; }
+
+/* ---------- Glare build-log cards ---------- */
+.dark-side-portfolio .ds-glare {
+  display: block;
+  border: 2px solid #000;
+  box-shadow: 5px 5px 0 #000;
+}
+.dark-side-portfolio .ds-glare > .zzz-card { border: 0; box-shadow: none; }
+.dark-side-portfolio .ds-glare:hover { box-shadow: 8px 8px 0 #000; }
+
+/* ---------- Scrambled paragraph ---------- */
+.dark-side-portfolio .ds-scramble { max-width: 70ch; margin: 12px 0 0; font-size: inherit; }
+.ds-scramble p {
+  margin: 0;
+  max-width: 62ch;
+  font: 500 clamp(15px, 1.5vw, 19px)/1.65 var(--font-zzz-mono);
+  color: #f4f4f6;
+}
+
+/* ---------- Fuzzy banner ---------- */
+.ds-fuzzy-banner {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  padding: 14px 0;
+  border-top: 2px dashed #2a2d33;
+  border-bottom: 2px dashed #2a2d33;
+}
+
+/* ---------- Star-border contact cards ---------- */
+.dark-side-portfolio .ds-star-card {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #000;
+  box-shadow: 5px 5px 0 #000;
+  text-align: left;
+}
+
+/* ---------- Dock (desktop) ---------- */
+.ds-dock-host {
+  position: fixed;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  z-index: 48;
+  height: 130px;
+  pointer-events: none;
+}
+.ds-dock-host .dock { pointer-events: auto; }
+.dark-side-portfolio .ds-dock {
+  --dock-panel: rgba(14, 15, 17, .9) !important;
+  --dock-panel-edge: #000 !important;
+  --dock-tile: linear-gradient(180deg, #22252c 0%, #14161a 100%) !important;
+  --dock-tile-edge: rgba(212, 255, 0, .18) !important;
+  --dock-ink: #f4f4f6 !important;
+  border: 2px solid #000;
+  box-shadow: 5px 5px 0 #000, 0 0 34px rgba(212, 255, 0, .22) !important;
+}
+@media (min-width: 900px) {
+  .dark-side-portfolio > div > footer { padding-bottom: 120px; }
+}
+
+/* ---------- Party shake ---------- */
+.ds-shake { animation: ds-shake .65s cubic-bezier(.36, .07, .19, .97) both; }
+
+/* ---------- Boot sequence ---------- */
+.ds-boot {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle, rgba(212, 255, 0, .08) 1.2px, transparent 1.6px) 0 0 / 7px 7px,
+    #0e0f11;
+  cursor: pointer;
+  animation: ds-boot-in .2s ease both;
+}
+.ds-boot.is-leaving { animation: ds-boot-out .42s cubic-bezier(.7, 0, .3, 1) forwards; }
+.ds-boot-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  text-align: center;
+}
+.ds-boot-code {
+  font: 700 11px/1.3 var(--font-zzz-mono);
+  letter-spacing: .14em;
+  color: #ff5500;
+  text-transform: uppercase;
+}
+.ds-boot-decrypt { display: inline-block; }
+.ds-boot-line {
+  font: 700 clamp(12px, 1.6vw, 16px)/1.2 var(--font-zzz-mono);
+  letter-spacing: .1em;
+  color: #f4f4f6;
+}
+.ds-boot-line-enc { color: #d4ff00; }
+.ds-boot-bar {
+  width: min(420px, 80vw);
+  height: 16px;
+  padding: 2px;
+  border: 2px solid #d4ff00;
+}
+.ds-boot-bar i {
+  display: block;
+  height: 100%;
+  background: repeating-linear-gradient(-45deg, #d4ff00 0 8px, #b8dd00 8px 16px);
+  transform-origin: left;
+  animation: ds-boot-fill 2.5s steps(18, end) forwards;
+}
+.ds-boot-skip {
+  font: 600 10px/1 var(--font-zzz-mono);
+  letter-spacing: .14em;
+  color: #8a8f98;
+  text-transform: uppercase;
+}
+
+/* ---------- Chill mode ---------- */
+.ds-lebay-chill .ds-hero-badge { opacity: .85; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 767px) {
+  .ds-hero-badge { top: -26px; right: -6px; transform: scale(.78); transform-origin: top right; }
+  .ds-physics-stage { height: 360px; }
+  .ds-showcase { min-height: 0; }
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes ds-alarm { 50% { background: #d4ff00; } }
+@keyframes ds-stroke {
+  0%, 100% { -webkit-text-stroke-color: #d4ff00; text-shadow: none; }
+  50% { -webkit-text-stroke-color: #ff5500; text-shadow: 0 0 26px rgba(255, 85, 0, .45); }
+}
+@keyframes ds-wobble {
+  0%, 100% { transform: rotate(-4deg) scale(1); }
+  50% { transform: rotate(5deg) scale(1.08); }
+}
+@keyframes ds-stripes-40 { to { background-position: 39.598px 0; } }
+@keyframes ds-stripes-28 { to { background-position: 28.284px 0; } }
+@keyframes ds-bass {
+  50% { transform: scale(1.025) rotate(-.4deg); box-shadow: 8px 8px 0 #000, 0 0 40px rgba(212, 255, 0, .35); }
+}
+@keyframes ds-shake {
+  10%, 90% { transform: translate3d(-2px, 1px, 0) rotate(-.3deg); }
+  20%, 80% { transform: translate3d(4px, -2px, 0) rotate(.4deg); }
+  30%, 50%, 70% { transform: translate3d(-9px, 3px, 0) rotate(-.7deg); }
+  40%, 60% { transform: translate3d(9px, -3px, 0) rotate(.7deg); }
+}
+@keyframes ds-boot-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ds-boot-out { to { clip-path: inset(0 0 100% 0); } }
+@keyframes ds-boot-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }

@@ -253,7 +253,7 @@ const ClickSpark = forwardRef(
       const frame = now => {
         raf = 0;
         for (const burst of [...bursts]) {
-          const elapsed = now - burst.start;
+          const elapsed = Math.max(0, now - burst.start); // rAF timestamps can predate a burst spawned mid-frame
           const ctx = burst.ctx;
           ctx.setTransform(1, 0, 0, 1, 0, 0);
           ctx.clearRect(0, 0, burst.canvas.width, burst.canvas.height);
